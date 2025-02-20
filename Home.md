@@ -1,4 +1,4 @@
-Welcome to the TAC-COM wiki, pilot.
+Welcome to the TAC/COM wiki, pilot.
 
 TAC/COM can work with a variety of virtual audio devices and VoIP programs. Whilst setup should be fairly similar for whatever virtual audio cable program you choose, more detailed guides are available here.
 
@@ -10,6 +10,6 @@ Installation and Setup:
 
 Other guides:
 
-* [Noise Gate Configuration](https://github.com/Ozzletroll/TAC-COM/wiki/Noise-Gate-Configuration)
 * [Basic Usage](https://github.com/Ozzletroll/TAC-COM/wiki/Usage)
+* [Noise Gate Configuration](https://github.com/Ozzletroll/TAC-COM/wiki/Noise-Gate-Configuration)
 * [Reducing Latency](https://github.com/Ozzletroll/TAC-COM/wiki/Reducing-Latency)
