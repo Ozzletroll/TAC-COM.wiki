@@ -1,8 +1,4 @@
-# VB-CABLE
-
-VB-CABLE is a free donationware virtual audio device made by VB-AUDIO, available here: 
-
-[VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/index.htm)
+VB-CABLE is a free donationware virtual audio device made by VB-AUDIO, available [here](https://vb-audio.com/Cable/index.htm).
 
 All audio coming in the CABLE input is simply forwarded to the CABLE output.
 
