@@ -21,6 +21,10 @@ VB-Audio have more in-depth support available [here](https://vb-audio.com/Servic
 3. Set the TAC/COM input device to your microphone input device.
 4. Set the TAC/COM output device to "CABLE Input (VB-Audio Virtual Cable)".
 
+<p align="center">
+  <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/setup.png" alt="Screenshot of the TAC/COM window setup with a microphone input device and 'CABLE Input Input (VB-Audio Virtual Cable)' as the output device.">
+</p>
+
 ## Discord Setup
 
 1. Open Discord and navigate to "User Settings".
@@ -28,7 +32,7 @@ VB-Audio have more in-depth support available [here](https://vb-audio.com/Servic
 3. Set input device to "CABLE Output (VB-Audio Virtual Cable)".
 
 <p align="center">
-  <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/discord-setup-1.png" alt="Screenshot of the TAC/COM window setup with a microphone input device and 'CABLE Input Input (VB-Audio Virtual Cable)' as the output device.">
+  <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/discord-setup-1.png" alt="Screenshot of Discord's Voice & Video settings, with the input device set to 'CABLE Output (VB-Audio Virtual Cable)'.">
 </p>
 
 4. Set Discord's noise suppression to "None". Unless disabled fully, Discord's noise suppression will interfere with TAC/COM's radio mic sfx. TAC/COM uses it's own built-in adjustable noise gate that does not affect the sfx channel.
