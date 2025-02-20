@@ -12,3 +12,4 @@ Other guides:
 
 * [Noise Gate Configuration](https://github.com/Ozzletroll/TAC-COM/wiki/Noise-Gate-Configuration)
 * [Basic Usage](https://github.com/Ozzletroll/TAC-COM/wiki/Usage)
+* [Reducing Latency](https://github.com/Ozzletroll/TAC-COM/wiki/Latency)
