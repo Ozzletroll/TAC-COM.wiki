@@ -10,6 +10,30 @@ Speak into the microphone, with and without the push-to-talk key enabled. Depend
 
 If there is no noticeable latency at this stage. Then TAC/COM is unlikely to be the source of the delay, and your chosen Virtual Audio Device is likely the cause.
 
+## Configuring Input/Output Sample Rate
+
+It is important that all input and output devices, both hardware and virtual, are set to the same sample rate to avoid unnecessary conversions. Discord (and most other VoIP programs) require an input sample rate of 48kHz.
+
+To adjust your device's sample rate, you need to find your microphone's sample rate:
+1. Navigate to "Control Panel > Hardware and Sound > Manage Audio Devices".
+2. Find your microphone under "Recording"
+3. Right-click your device and go "Properties > Advanced".
+4. Note your device's sample rate. Usually this is 16/24bit and 48kHz (48000Hz).
+
+Next, set your virtual audio output device to the same sample rate.
+1. Start from "Control Panel > Hardware and Sound > Manage Audio Devices".
+2. Find your virtual output device under "Recording".
+3. Right-click your device and go "Properties > Advanced".
+4. Ensure device's sample rate matches your microphone's bit-depth / sample rate.
+
+Finally, set your virtual audio input device to the same sample rate
+1. From "Control Panel > Hardware and Sound > Manage Audio Devices"
+2. Find your virtual input device under "Playback".
+3. Right-click your device and go "Properties > Advanced".
+4. Ensure device's sample rate matches your microphone's bit-depth / sample rate.
+
+Virtual audio devices usually include a UI that allows you to set the virtual device's internal samplerate and bitdepth. Ensure that all sample rates are set to 48kHz (48000Hz).
+
 ## Adjusting Latency in Virtual Audio Devices
 
 Virtual Audio Devices usually include a control panel or UI that lets you adjust their internal buffer. This is usually a trade-off between stability and responsiveness.
