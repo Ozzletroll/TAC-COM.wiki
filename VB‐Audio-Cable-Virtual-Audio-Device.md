@@ -31,10 +31,9 @@ VB-Audio have more in-depth support available [here](https://vb-audio.com/Servic
   <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/discord-setup-1.png" alt="Screenshot of the TAC/COM window setup with a microphone input device and 'CABLE Input Input (VB-Audio Virtual Cable)' as the output device.">
 </p>
 
-4. Set Discord's noise suppression to "None".
+4. Set Discord's noise suppression to "None". Unless disabled fully, Discord's noise suppression will interfere with TAC/COM's radio mic sfx. TAC/COM uses it's own built-in adjustable noise gate that does not affect the sfx channel.
 
 <p align="center">
   <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/discord-setup-2.png" alt="Screenshot of Discord's Voice & Video settings, with Noise Suppression set to 'None'.">
 </p>
 
-> **Unless disabled fully, Discord's noise suppression will interfere with TAC/COM's radio mic sfx. TAC/COM uses it's own built-in adjustable noise gate that does not affect the sfx channel.**
