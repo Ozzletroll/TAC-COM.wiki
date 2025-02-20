@@ -4,7 +4,7 @@ Voice changers and vocal processors like TAC/COM do introduce a small degree a l
 
 ## Isolating TAC/COM
 
-If experiencing noticeable latency, it is first important to try and identify the program responsible. To isolate TAC/COM, set your input device to your desired microphone input, and your output device to your headset speakers.
+If experiencing noticeable latency, it is first important to try and identify the program responsible. To to help isolate the cause, open TAC/COM and set your input device to your desired microphone input, and your output device to your headset speakers.
 
 Speak into the microphone, with and without the push-to-talk key enabled. Depending on your hardware, TAC/COM should not introduce more than ~30ms of latency. If there is a noticeable delay in your voice, then TAC/COM is responsible, and you should submit a bug report [here](https://github.com/Ozzletroll/TAC-COM/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=%5BBUG%5D).
 
