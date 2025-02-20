@@ -5,5 +5,4 @@ TAC/COM can work with a variety of virtual audio devices and VoIP programs. Whil
 ***
 Installation and Setup:
 
-* [VB-Audio Cable]
-* [VoiceMeeter]
+* [VB-CABLE Virtual Audio Device](https://github.com/Ozzletroll/TAC-COM/wiki/VB%E2%80%90Audio-Cable-Virtual-Audio-Device)
