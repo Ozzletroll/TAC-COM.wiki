@@ -22,6 +22,18 @@ Installations of VB-CABLE also include a control panel, found in "Program Files/
   <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/vb-cable-latency.png" alt="Screenshot of VB-CABLE's Control Panel, with the latency menu highlighted.">
 </p>
 
-Setting the value lower will reduce the latency. However, setting the value too low will introduce errors and distortion, and at too low values will simply prevent audio playback.
+Setting the value lower will reduce the latency. However, setting the value too low can introduce errors and distortion, and at too low values will simply prevent audio playback.
 
 Further support for VB-CABLE can be found [here](https://vb-audio.com/Services/support.htm), including excellent documentation, step-by-step youtube videos, and an extensive support Discord.
+
+### VoiceMeeter
+
+VoiceMeeter's UI includes the ability to easily adjust the internal buffer size. From the UI, right click the virtual input channel's samplerate/buffer label (this should read something like "48.0kHz - 7168 L"). Select your desired buffer size from the drop down menu.
+
+<p align="center">
+  <img src="https://github.com/Ozzletroll/TAC-COM/blob/main/TAC_COM/Static/Images/voicemeeter-latency.png" alt="Screenshot of VoiceMeeter's UI, with the buffer menu highlighted.">
+</p>
+
+Setting the value lower will reduce the latency. However, setting the value too low can introduce errors and distortion, and at too low values will simply prevent audio playback.
+
+Further support for VoiceMeeter can be found [here](https://vb-audio.com/Services/support.htm), including excellent documentation, step-by-step youtube videos, and an extensive support Discord.
